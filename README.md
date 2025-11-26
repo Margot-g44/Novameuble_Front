@@ -30,7 +30,6 @@ L'authentification est basée sur **JWT** et gérée côté frontend via **local
 - [Fonctionnalités](#fonctionnalités)  
 - [Stack technique](#stack-technique)  
 - [Conventions](#conventions)  
-- [CI / CD et déploiement](#ci--cd-et-déploiement)
 
 ---
 
